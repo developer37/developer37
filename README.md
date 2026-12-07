@@ -15,5 +15,5 @@ I'm Walter
 
 
 ### Submission
-- [Full-Stack Submissions] [https://github.com/developer37/Portfolio](https://github.com/developer37/FS-BootCamp)
+- [Full-Stack Submissions] https://github.com/developer37/FS-BootCamp
   
